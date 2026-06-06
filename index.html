@@ -1,13 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Tutor - Start Learning</title>
-
-<!-- Google Font -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-
 <style>
 /* ===== GLOBAL ===== */
 body {
@@ -37,24 +27,6 @@ body {
     opacity: 0.8;
 }
 
-/* ===== NAVBAR ===== */
-.main-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 10px;
-    font-size: 14px;
-}
-.main-nav a:hover,
-.main-nav a.active {
-    font-weight: 600;
-    text-decoration: underline;
-}
-.logout-btn {
-    background: #e53935;
-    padding: 5px 10px;
-    border-radius: 4px;
-}
-
 /* ===== MAIN LAYOUT ===== */
 .learning-container {
     display: flex;
@@ -62,33 +34,34 @@ body {
     gap: 15px;
 }
 
-/* ===== LEFT PANEL ===== */
+/* ===== LEFT PANEL (REDUCED) ===== */
 .selection-panel {
-    width: 28%;
+    width: 20%;
     background: white;
-    padding: 15px;
+    padding: 12px;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
 .selection-panel h3 {
     margin-top: 0;
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .form-select {
     width: 100%;
-    padding: 8px;
+    padding: 7px;
     border-radius: 5px;
     border: 1px solid #ccc;
     margin-bottom: 10px;
+    font-size: 13px;
 }
 
 .topic-description {
     background: #eef5ff;
     padding: 10px;
     border-radius: 6px;
-    font-size: 13px;
+    font-size: 12px;
     margin-bottom: 10px;
 }
 
@@ -107,9 +80,9 @@ body {
     background: #43a047;
 }
 
-/* ===== RIGHT PANEL ===== */
+/* ===== RIGHT PANEL (EXPANDED) ===== */
 .content-area {
-    width: 72%;
+    width: 80%;
     background: white;
     padding: 15px;
     border-radius: 10px;
@@ -124,17 +97,19 @@ body {
     color: #0d47a1;
 }
 
-/* ===== VIDEO ===== */
+/* ===== VIDEO BIGGER ===== */
 .video-learning-layout {
     display: flex;
     gap: 15px;
 }
+
 .video-wrapper {
-    flex: 2;
+    flex: 1;
 }
+
 video, iframe {
     width: 100%;
-    height: 480px;
+    height: 650px;
     border-radius: 10px;
     border: 1px solid #ddd;
 }
